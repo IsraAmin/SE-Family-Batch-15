@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
     paths: ['se-family15-pages.zip']
+  schedule:
+    - cron: '17,47 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
